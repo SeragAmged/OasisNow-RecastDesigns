@@ -22,6 +22,7 @@ class AuthState extends Equatable {
     emailError,
     passwordError,
     confirmPasswordError,
+    isLoading,
   ];
   AuthState copyWith({
     AuthScreenMode? screenMode,
