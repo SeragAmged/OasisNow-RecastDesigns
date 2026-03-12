@@ -28,3 +28,8 @@ flutter:
   assets:
     - assets/icons/
     - assets/images/gallery/
+
+  fonts:
+    - family: Satoshi Variable
+      fonts:
+        - asset: assets/fonts/Satoshi-Variable.ttf
